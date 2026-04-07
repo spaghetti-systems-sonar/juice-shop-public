@@ -11,4 +11,5 @@ app.get("search", function handler(req, res) {
   pool.query(query1, [], function(err, results) {
     // process results
   });
+      
 });
